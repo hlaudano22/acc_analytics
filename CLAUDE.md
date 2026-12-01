@@ -47,6 +47,11 @@ comp1 = load_data('file_name-1.xlsx')
 - It picks the reader from the file ending: `.csv` uses `read_csv`, anything else (xlsx) uses `read_excel`.
 - For exporting a file, HW5 has a matching `save_data` function that saves to `Data_Files\`. It catches `OSError`, because `to_csv` doesn't raise `FileNotFoundError` when the folder is missing.
 
+# Lecture pages and transcripts
+- `Lecture_Notes\Lecture Pages\` has one PDF per lecture (screens + cleaned transcript). Scripts and the agent brief are in `_scripts\`.
+- Kaltura recordings have two streams. The 1080p screen share is the one with no parent entry; the child is the camera.
+- On the school desktop, faster-whisper's model download and audio loader both break. Download the 4 files of `Systran/faster-whisper-small.en` from Hugging Face with curl into a `model` folder next to the script, and decode audio with PyAV (see `_scripts\transcribe.py`).
+
 # Live notebook edits in VS Code
 - If the session starts with `ide` failed to connect (`CONNECTION_CLOSED`), tell me right away. Notebook edits still save to disk but may not show live in my window.
 - Running `/ide` didn't fix this on 11/4/2026. Restarting the Claude Code chat did. Restarting stops background agents, so check for running ones first and resume them after.
