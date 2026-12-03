@@ -20,3 +20,5 @@ Lecture_Notes/Lecture Pages/_html/
 
 # API keys (kept out of git)
 gemini_key.txt
+
+*.zip
